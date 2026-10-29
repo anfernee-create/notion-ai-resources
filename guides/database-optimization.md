@@ -10,7 +10,7 @@ Notion databases can grow rapidly and become slow or difficult to manage without
 2. [Property Management](#property-management)
 3. [Query Performance](#query-performance)
 4. [Formula Optimization](#formula-optimization)
-5. [Relation & Rollup Strategies](#relation-rollup-strategies)
+5. [Relation & Rollup Strategies](#relation--rollup-strategies)
 6. [Database Linking](#database-linking)
 7. [Workspace Organization](#workspace-organization)
 8. [Performance Monitoring](#performance-monitoring)

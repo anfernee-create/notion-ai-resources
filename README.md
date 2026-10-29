@@ -10,17 +10,17 @@
 
 ## 📚 Table of Contents
 
-- [What is This Repository?](#what-is-this-repository)
-- [Quick Start](#quick-start)
-- [Documentation](#documentation)
-- [Prompts Library](#prompts-library)
-- [Templates](#templates)
-- [API & Integrations](#api--integrations)
-- [Automations](#automations)
-- [Use Cases](#use-cases)
-- [Tutorials](#tutorials)
-- [Resources](#resources)
-- [Contributing](#contributing)
+- [What is This Repository?](#-what-is-this-repository)
+- [Quick Start](#-quick-start)
+- [Documentation](#-documentation)
+- [Prompts Library](#-prompts-library)
+- [Templates](#-templates)
+- [API & Integrations](#-api--integrations)
+- [Automations](#-automations)
+- [Use Cases](#-use-cases)
+- [Tutorials](#-tutorials)
+- [Resources](#-resources)
+- [Contributing](#-contributing)
 
 ---
 

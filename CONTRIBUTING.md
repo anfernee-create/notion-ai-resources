@@ -6,13 +6,13 @@ This repository thrives on community contributions. Whether you're adding prompt
 
 ## 📚 Table of Contents
 
-- [Code of Conduct](#code-of-conduct)
-- [How Can I Contribute?](#how-can-i-contribute)
-- [Getting Started](#getting-started)
-- [Contribution Guidelines](#contribution-guidelines)
-- [Style Guidelines](#style-guidelines)
-- [Commit Messages](#commit-messages)
-- [Pull Request Process](#pull-request-process)
+- [Code of Conduct](#-code-of-conduct)
+- [How Can I Contribute?](#-how-can-i-contribute)
+- [Getting Started](#-getting-started)
+- [Contribution Guidelines](#-contribution-guidelines)
+- [Style Guidelines](#-style-guidelines)
+- [Commit Messages](#-commit-messages)
+- [Pull Request Process](#-pull-request-process)
 
 ---
 

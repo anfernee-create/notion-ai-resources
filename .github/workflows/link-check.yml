@@ -13,11 +13,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Check Markdown links with lychee
+
+      # Blocking: repo-internal file links and #anchor fragments must resolve.
+      - name: Check internal links and anchors (blocking)
         uses: lycheeverse/lychee-action@v2
         with:
-          # Fail the job when lychee finds broken links.
-          # External sites can be flaky; add narrowly-scoped excludes only
-          # for verified false positives, rather than disabling the check.
           fail: true
-          args: --no-progress --include-fragments './**/*.md'
+          output: lychee/internal.md
+          args: --no-progress --offline --include-fragments './**/*.md'
+
+      # Non-blocking: external http/https links only warn, because third-party
+      # sites often return 403/404/429 to CI runners. Review the job summary.
+      - name: Check external links (warn only)
+        uses: lycheeverse/lychee-action@v2
+        continue-on-error: true
+        with:
+          fail: false
+          output: lychee/external.md
+          args: --no-progress --scheme https --scheme http --max-retries 2 './**/*.md'

@@ -7,7 +7,7 @@ A comprehensive collection of customizable email templates designed for use with
 ## Table of Contents
 
 1. [Professional Email Templates](#professional-email-templates)
-2. [Marketing & Engagement](#marketing-engagement)
+2. [Marketing & Engagement](#marketing--engagement)
 3. [Notification Templates](#notification-templates)
 4. [Transactional Emails](#transactional-emails)
 5. [Team Communication](#team-communication)
