@@ -2,6 +2,29 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+
+### Fixed
+- Four paths in `docs/best-practices/` were folders holding a file of the same name (`writing-prompts.md`, `workflow-optimization.md`, `database-setup.md`, `team-collaboration.md`). Each is now a proper file at the same path, so the README's Best Practices links work.
+- Legacy nested `api/api-overview.md/` and `api/authentication.md/` folders removed. Their unique content was kept as a marked supplemental section in `api/documentation/api-overview.md` and `api/documentation/authentication.md`.
+- Broken internal links in `use-cases/advanced/`, `resources/learning/`, `docs/getting-started/introduction.md` and `api/documentation/authentication.md`
+- Table-of-contents anchors in `README.md`, `CONTRIBUTING.md`, `guides/database-optimization.md`, `guides/getting-started-solopreneurs.md`, `integrations/zapier-workflows.md`, `templates/email-templates-collection.md` and `docs/best-practices/prompt-engineering.md`
+- Placeholder lines in `templates/business/client-portal.md` that Markdown parsed as link definitions
+- Garbled characters in `LINK-AUDIT-REPORT.md`
+- Removed a duplicated `[1.0.0]` block from this changelog
+
+### Changed
+- Merged `Templates/`, `Resources/`, `Guides/` and `AI-Integrations/` into `templates/`, `resources/`, `guides/` and `integrations/`. See `LINK-AUDIT-REPORT.md` for the old and new paths.
+- `README.md`: prompt and template counts now match the files in `prompts/` and `templates/`. GitHub Discussions links now point to GitHub Issues. Last Updated changed to October 2026.
+- GitHub Discussions links across the docs now point to GitHub Issues
+
+### Added
+- `.github/workflows/link-check.yml`: on every push to `main` and every pull request, internal links and anchors are checked (blocking) and external links are checked (warning only)
+- `SECURITY.md`, `CODE_OF_CONDUCT.md`, issue templates and a pull request template
+- `.gitignore`, `.env.example`, `requirements.txt` and `package.json` for the API examples
+
+---
+
 ## [1.3.0] - 2026-04-13
 
 ### Fixed

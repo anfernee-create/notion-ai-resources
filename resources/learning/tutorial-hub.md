@@ -261,7 +261,7 @@ See [CONTRIBUTING.md](../../CONTRIBUTING.md) for guidelines.
 ### Communities
 
 - [r/Notion](https://reddit.com/r/Notion) - Reddit community
-- [GitHub Discussions](https://github.com/anfernee-create/notion-ai-resources/discussions) - Repository discussions
+- [GitHub Issues](https://github.com/anfernee-create/notion-ai-resources/issues) - Repository discussions
 - [Developer Forum](https://developers.notion.com/) - Developer community
 
 ---

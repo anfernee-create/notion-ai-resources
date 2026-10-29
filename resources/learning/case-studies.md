@@ -314,7 +314,7 @@ A comprehensive collection of real-world case studies demonstrating how individu
 
 ### Community Resources
 
-- Share your own case study via [GitHub Discussions](https://github.com/anfernee-create/notion-ai-resources/discussions)
+- Share your own case study via [GitHub Issues](https://github.com/anfernee-create/notion-ai-resources/issues)
 - Learn from others in [Blog Posts](blog-posts.md)
 
 ### Getting Started
@@ -334,7 +334,7 @@ Have a Notion AI success story? We'd love to feature it!
 
 **Submit via**:
 - GitHub Pull Request to this repository
-- [GitHub Discussions](https://github.com/anfernee-create/notion-ai-resources/discussions)
+- [GitHub Issues](https://github.com/anfernee-create/notion-ai-resources/issues)
 
 ---
 
