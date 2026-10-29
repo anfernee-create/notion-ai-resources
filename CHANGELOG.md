@@ -2,6 +2,29 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+
+### Fixed
+- Four paths in `docs/best-practices/` were folders holding a file of the same name (`writing-prompts.md`, `workflow-optimization.md`, `database-setup.md`, `team-collaboration.md`). Each is now a proper file at the same path, so the README's Best Practices links work.
+- Legacy nested `api/api-overview.md/` and `api/authentication.md/` folders removed. Their unique content was kept as a marked supplemental section in `api/documentation/api-overview.md` and `api/documentation/authentication.md`.
+- Broken internal links in `use-cases/advanced/`, `resources/learning/`, `docs/getting-started/introduction.md` and `api/documentation/authentication.md`
+- Table-of-contents anchors in `README.md`, `CONTRIBUTING.md`, `guides/database-optimization.md`, `guides/getting-started-solopreneurs.md`, `integrations/zapier-workflows.md`, `templates/email-templates-collection.md` and `docs/best-practices/prompt-engineering.md`
+- Placeholder lines in `templates/business/client-portal.md` that Markdown parsed as link definitions
+- Garbled characters in `LINK-AUDIT-REPORT.md`
+- Removed a duplicated `[1.0.0]` block from this changelog
+
+### Changed
+- Merged `Templates/`, `Resources/`, `Guides/` and `AI-Integrations/` into `templates/`, `resources/`, `guides/` and `integrations/`. See `LINK-AUDIT-REPORT.md` for the old and new paths.
+- `README.md`: prompt and template counts now match the files in `prompts/` and `templates/`. GitHub Discussions links now point to GitHub Issues. Last Updated changed to October 2026.
+- GitHub Discussions links across the docs now point to GitHub Issues
+
+### Added
+- `.github/workflows/link-check.yml`: on every push to `main` and every pull request, internal links and anchors are checked (blocking) and external links are checked (warning only)
+- `SECURITY.md`, `CODE_OF_CONDUCT.md`, issue templates and a pull request template
+- `.gitignore`, `.env.example`, `requirements.txt` and `package.json` for the API examples
+
+---
+
 ## [1.3.0] - 2026-04-13
 
 ### Fixed
@@ -92,70 +115,3 @@ For questions or feature requests, please open an issue on GitHub.
 **License**: MIT — See LICENSE file for details.# Changelog
 
 All notable changes to this project will be documented in this file.
-
-## [1.0.0] - 2025-11-08
-
-### Added
-- Initial comprehensive repository launch
-- 6 Templates: Kanban Board, Habit Tracker, CRM System, Knowledge Base, Content Calendar, Task Manager
-- 3 Prompt Collections: Database optimization, task management, summarization
-- 4 API Examples: JavaScript, Python, PHP CRUD operations
-- 2 Tutorials: Beginner and intermediate database tutorials
-- 2 Use Cases: Startup toolkit and student study planner
-- Zapier integration guide
-- Comprehensive prompt engineering guide
-- Contributing guidelines
-- MIT License
-- README with full documentation
-
-### Documentation
-- Complete README with repository overview
-- Contributing guidelines for community contributions
-- Getting started guide
-- Best practices for Notion AI
-
-### Integration & Automations
-- Zapier setup guide with 10+ workflow templates
-- Email to Notion automation examples
-- Slack to Notion integration guide
-- Google Forms to Notion setup
-- Scheduled AI summarization workflows
-
-### Resources
-- Formula library and best practices
-- Database optimization strategies
-- Performance tuning guide
-- Troubleshooting documentation
-
-## Future Plans
-
-### Upcoming (v1.1.0)
-- [ ] Ruby API examples
-- [ ] Go API examples
-- [ ] Advanced workflow tutorials
-- [ ] Freelancer use case
-- [ ] Agency client management use case
-- [ ] Marketing prompts collection
-- [ ] Personal development prompts
-- [ ] Slack automation guide
-- [ ] Email notification automations
-- [ ] Calendar sync automation
-
-### Roadmap (v2.0.0)
-- [ ] System architecture guide
-- [ ] Advanced performance optimization
-- [ ] Multi-database relations guide
-- [ ] AI model integration examples
-- [ ] Video tutorials
-- [ ] Interactive examples
-- [ ] Community showcase
-- [ ] Template marketplace
-- [ ] Notion AI comparison guide
-
-## Support
-
-For issues, questions, or feature requests, please open an issue on GitHub.
-
-## License
-
-MIT License - See LICENSE file for details
