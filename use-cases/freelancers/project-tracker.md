@@ -115,6 +115,18 @@ switch(prop("Status"))
 
 ## Dashboard Views
 
+### A fixed-price pilot in the Projects and Tasks databases
+
+Create one project for a deliverable with a defined finish line. For example, a café orders one printable menu poster and one phone preview, with one text revision. Record the agreed quote and requirements in the project page. Use Notes on the tasks to record the evidence for each approval, such as the approved dimensions or a link to the final proof.
+
+| Linked task | Evidence to record before moving to Done |
+| --- | --- |
+| Intake | The client approved use of the source photo, name, price, and output size |
+| Draft | The client approved a preview that preserves the product and leaves room for text |
+| Proof | The client approved the editable text and preview, and the printer's file specifications were checked |
+
+Copy the three task notes into a review block on the project page. Ask Notion AI to summarize that block and list unanswered requirements. Keep the draft in Review until the client approves it. Use Time Tracking to compare the real effort with the pilot estimate, then quote any follow-on work separately. A [worked guide in Chinese](https://github.com/AceDataCloud/Docs/blob/main/zh-Hans/use-cases/branded-ai-business-guide.mdx) describes the example deliverable and the self-service option after a pilot.
+
 ### Active Projects
 - Filter: Status != "Completed" && Status != "Cancelled"
 - Sort: End Date ascending
